@@ -40,6 +40,11 @@
       "peaceandcube:adventcalendar/carol_of_the_bells"
     ]
   },
+  "blue_danube": {
+    "sounds": [
+      "peaceandcube:adventcalendar/blue_danube"
+    ]
+  },
 
   "saxophone.sounds": {
     "sounds": [
