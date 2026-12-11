@@ -451,6 +451,17 @@ https://creativecommons.org/publicdomain/zero/1.0/deed.fr
 
 </details>
 
+<details>
+<summary>Événement de Noël 2026</summary>
+
+| CustomModelData | Item 	              | Model path                                            |
+|-----------------|-----------------------|-------------------------------------------------------|
+| 261200          | fishing_rod           | peaceandcube:event/noel2026/bonnet                    |
+| 261200          | heart_of_the_sea      | peaceandcube:event/noel2026/canne_de_glace_1          |
+| 261200          | flower_banner_pattern | peaceandcube:event/noel2026/canne_de_glace_texture    |
+
+</details>
+
 ### Donjons
 
 <details>
