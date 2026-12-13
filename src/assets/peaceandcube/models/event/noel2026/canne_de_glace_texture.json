@@ -1,0 +1,6 @@
+{
+    "parent": "item/fishing_rod",
+    "textures": {
+        "layer0": "peaceandcube:event/noel2026/canne_de_glace"
+    }
+}

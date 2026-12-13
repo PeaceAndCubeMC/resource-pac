@@ -134,6 +134,13 @@
                 }
             },
             {
+                "threshold": 261200,
+                "model": {
+                    "type": "model",
+                    "model": "peaceandcube:event/noel2026/bonnet"
+                }
+            },
+            {
                 "threshold": 2507001,
                 "model": {
                     "type": "model",

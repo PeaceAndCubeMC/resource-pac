@@ -29,6 +29,13 @@
                 }
             },
             {
+                "threshold": 261200,
+                "model": {
+                    "type": "model",
+                    "model": "peaceandcube:event/noel2026/canne_de_glace_texture"
+                }
+            },
+            {
                 "threshold": 2022101,
                 "model": {
                     "type": "model",

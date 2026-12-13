@@ -119,6 +119,21 @@
                         "model": "peaceandcube:event/peche_hivernale/ph_canne_skin_0"
                     }
                 }
+            },
+            {
+                "threshold": 261200,
+                "model": {
+                    "type": "minecraft:condition",
+                    "property": "minecraft:fishing_rod/cast",
+                    "on_false": {
+                        "type": "minecraft:model",
+                        "model": "peaceandcube:event/noel2026/canne_de_glace_1"
+                    },
+                    "on_true": {
+                        "type": "minecraft:model",
+                        "model": "peaceandcube:event/noel2026/canne_de_glace_0"
+                    }
+                }
             }
         ]
     }
