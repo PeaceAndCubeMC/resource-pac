@@ -134,6 +134,13 @@
                 }
             },
             {
+                "threshold": 102701,
+                "model": {
+                    "type": "model",
+                    "model": "peaceandcube:buildbattle/build_thematique/item_2701"
+                }
+            },
+            {
                 "threshold": 261200,
                 "model": {
                     "type": "model",

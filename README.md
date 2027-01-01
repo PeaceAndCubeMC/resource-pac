@@ -87,6 +87,7 @@ https://creativecommons.org/publicdomain/zero/1.0/deed.fr
 | 102610          | heart_of_the_sea          | peaceandcube:buildbattle/build_thematique/item_2610                       |
 | 102611          | heart_of_the_sea          | peaceandcube:buildbattle/build_thematique/item_2611                       |
 | 102612          | heart_of_the_sea          | peaceandcube:buildbattle/build_thematique/item_2612                       |
+| 102701          | heart_of_the_sea          | peaceandcube:buildbattle/build_thematique/item_2701                       |
 
 </details>
 
